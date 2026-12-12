@@ -1,0 +1,10 @@
+PUZZLE VAULT  /  THE ASTRAL TREASURY
+
+1. Extract the whole ZIP into a folder.
+2. To play, open Puzzle-Vault.html in Chrome or Edge and select First Light.
+3. To edit, open the folder in a code editor and preview index.html in your browser.
+4. Save your changes, then refresh index.html. README.md explains the files and
+   how to rebuild Puzzle-Vault.html when you're done.
+
+To return changes, zip the edited folder and send it back to the project owner.
+The original repository stays private. This copy works without GitHub access.

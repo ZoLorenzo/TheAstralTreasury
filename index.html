@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Puzzle Vault — The Astral Treasury</title>
+<meta name="theme-color" content="#090d22"><meta name="description" content="Explore a starlit observatory with Vesper. Solve four celestial locks and make your own constellation.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="game">
+<canvas id="world" aria-label="The Astral Treasury, a first person 3D observatory"></canvas>
+<canvas id="magic" aria-hidden="true"></canvas>
+<div id="veil"></div>
+<section id="home">
+<div class="intro"><div class="crest"><i></i><span>✧</span><b>✦</b><span>✧</span><i></i></div>
+<div class="kicker">The Astral Treasury</div>
+<h1>Puzzle<br>Vault</h1>
+<p id="tag">Open the vault. Bring back the stars.</p>
+<button class="gold enter" id="start"><svg viewBox="0 0 24 24"><path d="m6 3 14 9-14 9z" fill="currentColor" stroke="none"/></svg><span>Enter the vault</span></button>
+<button id="fresh" class="plain" hidden>New expedition</button>
+<div class="homeLinks"><button class="plain" id="how"><svg viewBox="0 0 24 24"><path d="M12 6Q7 2 2 5v14q5-3 10 1 5-4 10-1V5q-5-3-10 1v14"/></svg>How to play</button><em></em><button class="plain" id="archive"><svg viewBox="0 0 24 24"><path d="M12 2Q13 11 22 12 13 13 12 22 11 13 2 12 11 11 12 2Z"/><path d="M19 2v6m-3-3h6"/></svg>Star map</button></div></div>
+</section>
+<div id="toolbar"><button class="round" id="audioBtn" aria-label="Sound" title="Sound"></button><button class="round" id="settings" aria-label="Settings" title="Settings"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3.3"/><path d="M9 4 10 2h4l1 2 2 1 2-1 2 3-1 2 1 2 2 1-1 4-2 .5-2 2V21l-4 1-1-2h-2l-2 2-4-2v-2l-1-2-2-1v-4l2-1 1-2-1-2 3-3z"/></svg></button></div>
+<div id="hud" hidden>
+<div class="status"><div class="caps" id="level"></div><div id="lockstrip"></div><div id="goal"></div></div>
+<div id="stats"><span id="time">00:00</span><span id="moves"></span><button class="round" id="pause" aria-label="Pause"><svg viewBox="0 0 24 24"><path d="M8 5v14m8-14v14" stroke-width="3"/></svg></button></div>
+<div class="reticle"></div><div id="targets"></div>
+<div id="controls"><div id="keys"><kbd>WASD</kbd> Move <kbd>Drag</kbd> Look <kbd>E</kbd> Use</div><button id="travel" class="dark">✧ &nbsp; Navigate</button></div>
+<button class="gold" id="use" hidden></button>
+<div id="stick"><i></i></div>
+</div>
+<div id="notice" role="status"></div>
+<dialog id="panel"></dialog>
+</main>
+<script src="world.js"></script>
+<script src="magic.js"></script>
+<script src="game.js"></script>
+</body></html>
